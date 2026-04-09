@@ -1,0 +1,41 @@
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #969ff0, #beb0cd);
+  letter-spacing: 2px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding-top: 50px;
+  background-color: #f0f4f8;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+button {
+  background-color: #7985ed;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: #575858;
+}
+
+#output {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #333;
+}
